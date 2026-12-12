@@ -1,0 +1,156 @@
+/* Basic settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e7e7e7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    display: flex;
+    background: white;
+}
+
+/* Left section */
+.left {
+    width: 50%;
+    padding: 50px;
+}
+
+.logo {
+    color: #4056c9;
+}
+
+.content {
+    margin-top: 70px;
+}
+
+/* Heading and paragraph */
+h2 {
+    color: #4056c9;
+    margin-bottom: 15px;
+}
+
+p {
+    color: gray;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+/* Input boxes */
+.input-box {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    margin-top: 15px;
+}
+
+.input-box label {
+    display: block;
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 5px 0;
+    font-size: 13px;
+}
+
+/* Remember and forgot password */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.remember input {
+    width: auto;
+}
+
+.options a {
+    text-decoration: none;
+    color: gray;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 12px 30px;
+    cursor: pointer;
+}
+
+.login {
+    background: #4056e8;
+    color: white;
+    border: none;
+}
+
+.signup {
+    background: white;
+    border: 1px solid #ccc;
+}
+
+/* Social login */
+.social {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    font-size: 12px;
+}
+
+.social a {
+    color: #4056c9;
+    text-decoration: none;
+}
+
+/* Right section */
+.right {
+    width: 50%;
+    background: #f7f7f7;
+    padding: 50px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 13px;
+}
+
+/* Bicycle image */
+.right img {
+    width: 100%;
+    margin-top: 100px;
+}
