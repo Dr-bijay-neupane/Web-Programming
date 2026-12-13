@@ -133,7 +133,7 @@ body {
 .register-link p a:hover {
     text-decoration: underline;
     color: rgb(69, 69, 181);
-}
+} 
 
 
 /* sign up css style */
@@ -178,12 +178,36 @@ body {
 }
 
 /* input fields */
-.sign-up input {
+.sign-up input:not([type="checkbox"]) {
     width: 100%;
     padding: 12px;
     margin-bottom: 15px;
     border: 1px solid #ccc;
     border-radius: 5px;
+}
+
+/* required star */
+.required {
+    color: red;
+}
+
+/* terms and conditions */
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 5px 0 20px;
+}
+
+.sign-up .terms input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.sign-up .terms label {
+    margin: 0;
+    font-size: 13px;
 }
 
 /* register button */
@@ -208,18 +232,19 @@ body {
     font-size: 14px;
 }
 
-/* login link */
+/* links */
 .sign-up a {
     color: #007bff;
     text-decoration: none;
 }
 
+/* back home link */
 .back-home {
     position: absolute;
     top: 20px;
     left: 20px;
     text-decoration: none;
-    color: #faf8f8;
+    color: #cebbbb;
     font-size: 16px;
 }
 
